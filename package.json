@@ -1,0 +1,31 @@
+{
+  "name": "@nexus-finance/mcp",
+  "version": "0.1.1",
+  "mcpName": "io.github.djtellado/nexus-finance",
+  "description": "MCP server for the Nexus Finance API v1 — use with Claude Desktop, Claude Code, or any MCP host",
+  "type": "module",
+  "bin": { "nexus-finance-mcp": "./dist/server.js" },
+  "main": "./dist/server.js",
+  "exports": { ".": "./dist/server.js" },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "nexus-finance", "claude", "ai", "finance", "compliance", "contract-analysis", "risk", "var", "rwa", "emir", "remit"],
+  "author": "Quantum Nexus Ventures FZCO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djtellado/nexus-finance-mcp.git"
+  },
+  "homepage": "https://nexusquantum.finance",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}

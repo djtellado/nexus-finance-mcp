@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.djtellado/nexus-finance",
+  "title": "Nexus Finance",
+  "description": "AI workbench for financial contract analysis, risk analytics (VaR/CVaR, RWA Basel III), regulatory compliance (EMIR, REMIT, MiFID II, CBAM, EUDR) and counterparty due diligence. Zero Retention. 8 MCP tools.",
+  "websiteUrl": "https://nexusquantum.finance",
+  "repository": {
+    "url": "https://github.com/djtellado/nexus-finance-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@nexus-finance/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NEXUS_FINANCE_API_KEY",
+          "description": "Nexus Finance API key (must start with nf_). Obtain from your dashboard at https://app.nexusquantum.finance",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "NEXUS_FINANCE_BASE_URL",
+          "description": "Base URL of the Nexus Finance API. Defaults to https://app.nexusquantum.finance",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
